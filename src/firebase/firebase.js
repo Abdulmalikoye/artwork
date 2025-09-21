@@ -6,12 +6,12 @@ import { getStorage } from "firebase/storage";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyD6XWpYR29_sFB-lYLp3uDIg0VXaypEjA4",
-  authDomain: "artwork-project-6fdea.firebaseapp.com",
-  projectId: "artwork-project-6fdea",
-  storageBucket: "artwork-project-6fdea.appspot.com",
-  messagingSenderId: "867177793114",
-  appId: "1:867177793114:web:3b1f6ba9217c60c7e1ba63",
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
   measurementId: "G-2LN83VEYP4",
 };
 
